@@ -1,17 +1,5 @@
-pipeline {
-    agent any
-
-    stages {
-        stage('Build') {
-            steps {
-                echo 'Building application'
-            }
-        }
-
-        stage('Test') {
-            steps {
-                echo 'Running tests'
-            }
-        }
+node {
+    stage('Hello') {
+        echo 'Hello from Scripted Pipeline'
     }
 }
