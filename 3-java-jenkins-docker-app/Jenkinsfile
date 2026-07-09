@@ -28,6 +28,20 @@ pipeline {
                 sh 'docker run --rm java-jenkins-docker:latest'
                 }
             }
-        }        
+        }       
+
+
+    }
+
+        post {
+        always {
+            cleanWs()
+        }
+        success {
+            echo 'Pipeline completed successfully!'
+        }
+        failure {
+            echo 'Pipeline failed!'
+        }
     }
 }
